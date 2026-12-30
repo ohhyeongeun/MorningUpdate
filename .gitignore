@@ -1,2 +1,6 @@
 logs/
 *.log
+*.jsonl
+test-results*.xml
+config.local.json
+.DS_Store

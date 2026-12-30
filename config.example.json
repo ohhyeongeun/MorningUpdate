@@ -1,0 +1,42 @@
+{
+  "winget": {
+    "enabled": true,
+    "listTimeoutMinutes": 5,
+    "upgradeTimeoutMinutes": 20,
+    "exclude": [],
+    "skipIfRunning": {
+      "Google.Antigravity": "Antigravity",
+      "Microsoft.Teams": "ms-teams",
+      "Microsoft.WindowsTerminal": "WindowsTerminal",
+      "Zoom.Zoom.EXE": "Zoom"
+    }
+  },
+  "tools": [
+    {
+      "name": "npm 전역 패키지",
+      "file": "%ProgramFiles%\\nodejs\\npm.cmd",
+      "runArgs": "update -g",
+      "dryRunArgs": "outdated -g",
+      "timeoutMinutes": 10,
+      "enabled": true
+    },
+    {
+      "name": "Claude Code",
+      "file": "%USERPROFILE%\\.local\\bin\\claude.exe",
+      "runArgs": "update",
+      "dryRunArgs": "--version",
+      "timeoutMinutes": 10,
+      "enabled": true
+    }
+  ],
+  "retry": {
+    "maxRetries": 2,
+    "baseDelaySeconds": 3
+  },
+  "logging": {
+    "directory": "logs",
+    "retentionDays": 30,
+    "writeTextLog": true,
+    "writeJsonlLog": true
+  }
+}
