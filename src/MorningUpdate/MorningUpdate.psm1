@@ -1,4 +1,4 @@
-Set-StrictMode -Version Latest
+﻿Set-StrictMode -Version Latest
 
 function ConvertTo-HashtableCompat {
     [CmdletBinding()]
@@ -95,6 +95,7 @@ function Get-MorningUpdateConfig {
 }
 
 function Write-StructuredLog {
+    [Diagnostics.CodeAnalysis.SuppressMessageAttribute('PSAvoidAssignmentToAutomaticVariable', 'Event', Justification = 'Preserves public -Event parameter name for callers.')]
     [CmdletBinding()]
     param(
         [Parameter(Mandatory)]
@@ -139,6 +140,7 @@ function Write-StructuredLog {
 }
 
 function Get-WingetUpgradeIds {
+    [Diagnostics.CodeAnalysis.SuppressMessageAttribute('PSUseSingularNouns', '', Justification = 'Preserves exported module function name.')]
     [CmdletBinding()]
     param(
         [AllowEmptyCollection()]
@@ -158,7 +160,7 @@ function Get-WingetUpgradeIds {
         }
     }
 
-    return ,$ids.ToArray()
+    return $ids.ToArray()
 }
 
 function Test-TargetProcessRunning {
@@ -264,6 +266,7 @@ function Invoke-CommandWithRetry {
 }
 
 function Remove-ExpiredLogs {
+    [Diagnostics.CodeAnalysis.SuppressMessageAttribute('PSUseSingularNouns', '', Justification = 'Preserves exported module function name.')]
     [CmdletBinding()]
     param(
         [Parameter(Mandatory)]

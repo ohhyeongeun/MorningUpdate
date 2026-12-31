@@ -1,4 +1,4 @@
-# 매일 아침 프로그램 업데이트 CLI 진입점 (작업 스케줄러: MorningUpdate)
+﻿# 매일 아침 프로그램 업데이트 CLI 진입점 (작업 스케줄러: MorningUpdate)
 # 모의 실행: powershell -ExecutionPolicy Bypass -File update.ps1 -DryRun
 [CmdletBinding()]
 param(
